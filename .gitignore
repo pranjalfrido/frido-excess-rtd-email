@@ -1,0 +1,27 @@
+﻿# Secrets & credentials
+sa_key.json
+.env
+env.yaml
+credentials.json
+*.pem
+*.p12
+*.pfx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Excel output files (generated artifacts)
+*.xlsx
+*.xls
+
+# Node
+node_modules/
+.npm
+
+# OS
+.DS_Store
+Thumbs.db
