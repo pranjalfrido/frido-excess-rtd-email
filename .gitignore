@@ -2,6 +2,7 @@
 sa_key.json
 .env
 env.yaml
+env_flags.yaml
 credentials.json
 *.pem
 *.p12
